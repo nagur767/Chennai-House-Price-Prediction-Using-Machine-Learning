@@ -62,7 +62,7 @@ Interactive prediction dashboard
 
 Clone the repository:
 
-git clone https://github.com/nagur767/chennai-house-price-prediction.git
+git clone https://github.com/nagur767/Chennai-House-Price-Prediction-Using-Machine-Learning
 
 Install dependencies:
 
@@ -79,4 +79,6 @@ streamlit run app.py
 The project develops a regression-based house price prediction solution and provides insights into the property characteristics associated with residential sale prices.
 
 **Author**
+
 Nagurvali Sayyad
+https://github.com/nagur767/Chennai-House-Price-Prediction-Using-Machine-Learning
