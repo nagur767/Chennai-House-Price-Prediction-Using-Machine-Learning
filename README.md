@@ -62,7 +62,7 @@ Interactive prediction dashboard
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/chennai-house-price-prediction.git
+git clone https://github.com/nagur767/chennai-house-price-prediction.git
 
 Install dependencies:
 
